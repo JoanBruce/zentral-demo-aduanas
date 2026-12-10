@@ -1,0 +1,1 @@
+import{u as n,aw as s}from"./app-root-DNUcxcUc.js";import{c as p}from"./contract-types.config-p6DpM9ae.js";const y=t=>{const{t:a}=n(),{data:r}=s(t??void 0);return p(r?.payrollCountry).map(o=>({value:o,label:a(`personnel.modal.contractTypes.${o}`)}))};export{y as u};

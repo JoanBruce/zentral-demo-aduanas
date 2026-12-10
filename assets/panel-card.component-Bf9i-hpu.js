@@ -1,0 +1,1 @@
+import{j as a}from"./vendor-react-DIW8CHIs.js";import{j as s}from"./app-root-DNUcxcUc.js";import"./index-CCMdxPZl.js";import{T as t}from"./table-tokens-gRUy5kD-.js";const n=({children:r,className:o})=>a.jsx("section",{className:s(t,"border-neutral-border bg-neutral-card p-3 md:p-4",o),children:r});export{n as P};

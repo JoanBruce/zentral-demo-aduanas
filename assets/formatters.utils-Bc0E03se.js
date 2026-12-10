@@ -1,0 +1,1 @@
+import{B as e}from"./app-root-DNUcxcUc.js";const f=t=>{if(typeof t=="number")return t;const r=parseFloat(t);return Number.isFinite(r)?r:0},m=(t,r="EUR")=>e(t,{currency:r}),i=(t,r="—")=>{if(!t)return r;const[o,n,s]=t.slice(0,10).split("-");return!o||!n||!s?r:`${s}/${n}/${o}`};export{i as a,m as f,f as t};

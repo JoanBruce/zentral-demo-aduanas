@@ -1,0 +1,1 @@
+import{r as u}from"./vendor-react-DIW8CHIs.js";import{ad as n}from"./app-root-DNUcxcUc.js";import{u as i,U as m}from"./user-display.util-DbwNKk4p.js";function f(e,r,a){const{data:t}=n({companyId:e??void 0,currentOnly:!0,frameSize:m},{enabled:a&&e!=null});return u.useMemo(()=>{const s=new Set(r);return(t?.data??[]).filter(o=>!s.has(o.id)).map(i)},[t?.data,r])}export{f as u};

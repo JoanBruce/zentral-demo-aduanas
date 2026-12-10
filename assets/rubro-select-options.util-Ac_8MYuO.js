@@ -1,0 +1,1 @@
+const c=" › ",s=a=>[...a.path,a.name].join(" › "),i=(a,e)=>{if(!e)return a("financialRubros.select.unavailable");const n=s(e);return e.isActive?a("financialRubros.select.unavailableNamed",{name:n}):a("financialRubros.select.inactiveNamed",{name:n})},t=a=>a==="INCOME"||a==="EXPENSE";export{c as R,i as a,t as i,s as r};

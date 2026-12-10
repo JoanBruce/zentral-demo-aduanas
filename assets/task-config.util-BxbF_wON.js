@@ -1,0 +1,1 @@
+function s(o){return[...o].sort((i,t)=>{const n=i.position-t.position;return n!==0?n:i.id-t.id})}function r(o){const i=s(o),t=i.find(n=>n.isInitial)??i[0];return t?Number(t.id):void 0}export{r as p,s};

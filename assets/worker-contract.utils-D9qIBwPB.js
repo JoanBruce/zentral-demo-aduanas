@@ -1,0 +1,1 @@
+import{am as s}from"./app-root-DNUcxcUc.js";const e=t=>t?.length?t.find(u=>u.status===s.ACTIVE)??t.find(u=>u.status===s.SUSPENDED)??t.find(u=>u.status===s.DRAFT)??null:null,i=t=>(t.status===s.ACTIVE||t.status===s.SUSPENDED)&&t.documentFileId==null&&t.signedDocumentFileId==null;export{i,e as p};

@@ -1,0 +1,1 @@
+async function r(a,s={}){return c(async(n,o)=>{const t=await a(n,o);return{rows:t.ids,total:t.total}},s)}async function c(a,{pageSize:s=100,max:n=1e4}={}){const o=[];for(let t=0;t<n;t+=s){const l=await a(t,Math.min(s,n-t));if(o.push(...l.rows),l.rows.length===0||o.length>=l.total)break}return o}export{c as a,r as c};

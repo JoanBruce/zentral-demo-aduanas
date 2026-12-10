@@ -1,0 +1,1 @@
+import{U as e,V as o,W as i}from"./app-root-DNUcxcUc.js";const s=i({error:"commissions.validation.sellerRequired"}).int().min(1,"commissions.validation.sellerRequired"),a=e({workerId:s.nullable()}),m=e({items:o(e({invoiceId:i().int().min(1),workerId:s})).min(1,"commissions.validation.itemsRange").max(500,"commissions.validation.itemsRange")});export{m as b,a as s};

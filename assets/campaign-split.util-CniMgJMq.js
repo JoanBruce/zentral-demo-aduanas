@@ -1,0 +1,1 @@
+const s=1e4,a=r=>{const[t,e]=r.split("-").map(Number);return e===1?`${t-1}-12`:`${t}-${String(e-1).padStart(2,"0")}`},n=r=>{const t=r.trim().replace(",",".");if(t==="")return null;const e=Number(t);return Number.isFinite(e)?e:null},o=r=>r.reduce((t,e)=>t+Math.round((n(e.percentage)??0)*100),0);export{s as F,a,n as p,o as s};

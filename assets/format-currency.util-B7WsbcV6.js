@@ -1,0 +1,1 @@
+import{B as r,E as n}from"./app-root-DNUcxcUc.js";function m(o,i,a){const t=a?.minimumFractionDigits??a?.maximumFractionDigits;return r(o??0,{currency:i,locale:a?.locale,fallback:r(0,{currency:i,locale:a?.locale}),...t!=null?{fractionDigits:t}:{}})}function l(o,i,a){return n(o??0,i,a)}export{l as a,m as f};

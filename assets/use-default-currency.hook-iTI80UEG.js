@@ -1,0 +1,1 @@
+import{r as s}from"./vendor-react-DIW8CHIs.js";import{ay as t}from"./app-root-DNUcxcUc.js";function c(){const{data:r,isLoading:e}=t();return{code:s.useMemo(()=>r?.find(o=>o.isPreferred)?.code,[r]),isLoading:e}}export{c as u};

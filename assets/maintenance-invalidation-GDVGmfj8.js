@@ -1,0 +1,1 @@
+const n={plans:["maintenance","plans"],workOrders:["maintenance","work-orders"],alerts:["maintenance","alerts"],calendar:["maintenance","calendar"]},r=a=>Promise.all(Object.values(n).map(e=>a.invalidateQueries({queryKey:e})));export{n as M,r as i};

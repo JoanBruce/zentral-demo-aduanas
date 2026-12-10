@@ -1,0 +1,1 @@
+async function f(s,o,e=5){const l=[],n=[];for(let t=0;t<s.length;t+=e){const a=s.slice(t,t+e);(await Promise.allSettled(a.map(o))).forEach((r,u)=>(r.status==="fulfilled"?l:n).push(a[u]))}return{done:l,failed:n}}export{f as r};

@@ -1,0 +1,1 @@
+import{j as s}from"./vendor-react-DIW8CHIs.js";import{u as a}from"./app-root-DNUcxcUc.js";function r({status:t}){const{t:n}=a();return s.jsx("span",{className:"inline-flex rounded-full bg-neutral-background px-2 py-1 text-xs font-medium text-text-primary",children:n(`quotations.status.${t}`)})}export{r as Q};

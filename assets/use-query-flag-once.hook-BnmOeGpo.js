@@ -1,0 +1,1 @@
+import{k as f,r as t}from"./vendor-react-DIW8CHIs.js";function p(a,s,u=!0){const[n]=f(),e=n.get(a)==="1",r=t.useRef(!1),c=t.useRef(s);return c.current=s,t.useEffect(()=>{if(!e){r.current=!1;return}r.current||!u||(r.current=!0,c.current())},[e,u]),e}export{p as u};

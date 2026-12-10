@@ -1,0 +1,1 @@
+import{L as r,G as t}from"./app-root-DNUcxcUc.js";import{F as u,G as o}from"./supplier-expense.schema-CW5xrRWc.js";const y={list:async()=>(await r("/treasury/voucher-types")).data},a={all:["treasuryVoucherTypes"]},n=(e=!0)=>t({queryKey:a.all,queryFn:()=>y.list(),enabled:e,staleTime:1e3*60*60,retry:1}),p=(e,s=!0)=>e&&e.length>0?e:s?u:o;export{p as r,n as u};

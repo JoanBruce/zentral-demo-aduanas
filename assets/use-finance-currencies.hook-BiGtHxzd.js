@@ -1,0 +1,1 @@
+import{r as e}from"./vendor-react-DIW8CHIs.js";import{bO as a}from"./app-root-DNUcxcUc.js";import{f as i}from"./finance-currencies.util-zILlokk3.js";function u(r){const s=a();return e.useMemo(()=>i(s,r),[s,r])}export{u};

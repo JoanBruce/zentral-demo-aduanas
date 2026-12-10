@@ -1,0 +1,1 @@
+import{r as l}from"./vendor-react-DIW8CHIs.js";function o(e,r,t){const c=l.useRef(r);l.useEffect(()=>{r!==c.current&&(c.current=r,t&&e.current?.querySelector('[role="alert"]')?.scrollIntoView?.({block:"nearest"}))},[e,r,t])}export{o as u};

@@ -1,0 +1,1 @@
+const n=e=>{if(e==null||!/^\d+$/.test(e))return null;const t=Number(e);return t>0?t:null},s="expenseId",a=e=>`/finanzas/gastos?${s}=${e}`,o=e=>`/tesoreria/tesoreria?movementId=${e}`;export{s as E,a as e,n as p,o as t};
